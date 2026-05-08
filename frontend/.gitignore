@@ -13,6 +13,16 @@ build/
 .env.local
 .env.*.local
 
+# Backend environment files
+backend/.env
+backend/.env.local
+backend/.env.*.local
+
+# Stripe secret keys / config
+backend/stripe.key
+backend/stripe-secret.key
+backend/stripe.env
+
 # Firebase
 .firebase/
 firebase-debug.log
